@@ -127,3 +127,4 @@ body.geo-seen .geo-badge::after{animation:none;opacity:0}
 @media (max-width:1320px) and (min-width:901px){.header nav{gap:22px}.header .right{gap:16px}}
 .breadcrumb.geo-mark{padding-right:34px}
 .hero-img{max-height:250px}
+@media (max-width:600px){.filters{display:none}}
