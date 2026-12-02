@@ -124,3 +124,6 @@ body.geo-seen .geo-badge::after{animation:none;opacity:0}
 .geo-tooltip p{margin:0;color:var(--ink-soft);font-size:.83rem}
 .geo-tooltip code{font-family:'IBM Plex Mono',monospace;font-size:.76rem;background:var(--paper);padding:0 4px;border-radius:4px}
 @media (max-width:600px){.geo-tooltip{width:240px;right:-8px}}
+@media (max-width:1320px) and (min-width:901px){.header nav{gap:22px}.header .right{gap:16px}}
+.breadcrumb.geo-mark{padding-right:34px}
+.hero-img{max-height:250px}
